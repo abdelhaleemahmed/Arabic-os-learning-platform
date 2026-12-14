@@ -22,7 +22,7 @@ A comprehensive utility for analyzing translation coverage across documentation 
 
 **Download**:
 ```bash
-wget https://raw.githubusercontent.com/YOUR_USERNAME/REPO_NAME/main/tools/translation/translation_assessment.py
+wget https://raw.githubusercontent.com/abdelhaleemahmed/Arabic-os-learning-platform/main/tools/translation/translation_assessment.py
 chmod +x translation_assessment.py
 ```
 

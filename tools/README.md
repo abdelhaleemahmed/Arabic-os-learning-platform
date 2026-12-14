@@ -31,7 +31,7 @@ tools/
 **Quick Usage**:
 ```bash
 # Download the tool
-wget https://raw.githubusercontent.com/YOUR_USERNAME/REPO_NAME/main/tools/translation/translation_assessment.py
+wget https://raw.githubusercontent.com/abdelhaleemahmed/Arabic-os-learning-platform/main/tools/translation/translation_assessment.py
 
 # Make executable
 chmod +x translation_assessment.py
@@ -50,11 +50,11 @@ python3 translation_assessment.py --simple
 ### Via Git
 ```bash
 # Clone entire repository
-git clone https://github.com/YOUR_USERNAME/REPO_NAME.git
-cd REPO_NAME/tools/
+git clone https://github.com/abdelhaleemahmed/Arabic-os-learning-platform.git
+cd Arabic-os-learning-platform/tools/
 
 # Or download specific tool
-wget https://raw.githubusercontent.com/YOUR_USERNAME/REPO_NAME/main/tools/translation/translation_assessment.py
+wget https://raw.githubusercontent.com/abdelhaleemahmed/Arabic-os-learning-platform/main/tools/translation/translation_assessment.py
 ```
 
 ### Via Browser

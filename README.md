@@ -15,8 +15,8 @@ The Arabic OS Interactive Learning Platform provides comprehensive educational t
 ### Option 1: Interactive Tools (Recommended)
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/arabic-os-learning-platform.git
-cd arabic-os-learning-platform
+git clone https://github.com/abdelhaleemahmed/Arabic-os-learning-platform.git
+cd Arabic-os-learning-platform
 
 # Open the interactive tools in your browser
 open interactive/index.html
@@ -185,7 +185,7 @@ qemu-system-i386 -fda images/floppy.flp -boot a
 ### Example 3: Translation Management
 ```bash
 # Download translation assessment tool
-wget https://raw.githubusercontent.com/YOUR_USERNAME/REPO_NAME/main/tools/translation/translation_assessment.py
+wget https://raw.githubusercontent.com/abdelhaleemahmed/Arabic-os-learning-platform/main/tools/translation/translation_assessment.py
 chmod +x translation_assessment.py
 
 # Quick translation status check
@@ -249,8 +249,8 @@ python3 translation_assessment.py --simple # Quick status check
 ### Development Setup
 ```bash
 # Fork the repository
-git clone https://github.com/YOUR_USERNAME/arabic-os-learning-platform.git
-cd arabic-os-learning-platform
+git clone https://github.com/YOUR_USERNAME/Arabic-os-learning-platform.git   # your fork
+cd Arabic-os-learning-platform
 
 # For documentation development
 cd documentation/source
